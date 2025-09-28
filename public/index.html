@@ -1,0 +1,41 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Kids Calculator</title>
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body class="page">
+  <main class="card">
+    <h1>Kids Calculator</h1>
+    <p class="lead">Enter two numbers and choose an operation.</p>
+
+    <form method="post" action="/calculate" class="form">
+      <label>
+        First number
+        <input name="a" inputmode="decimal" pattern="[0-9.+\\-eE]*" placeholder="e.g. 12.5" required />
+      </label>
+
+      <label>
+        Second number
+        <input name="b" inputmode="decimal" pattern="[0-9.+\\-eE]*" placeholder="e.g. 3" required />
+      </label>
+
+      <label class="ops">
+        <input type="radio" name="op" value="add" checked /> Add (+)
+        <input type="radio" name="op" value="sub" /> Subtract (−)
+        <input type="radio" name="op" value="mul" /> Multiply (×)
+        <input type="radio" name="op" value="div" /> Divide (÷)
+      </label>
+
+      <div class="row">
+        <button class="btn" type="submit">Calculate</button>
+        <button class="btn ghost" type="reset">Clear</button>
+      </div>
+    </form>
+
+    <p class="note">Invalid letters will be rejected. Division by zero is not allowed.</p>
+  </main>
+</body>
+</html>
